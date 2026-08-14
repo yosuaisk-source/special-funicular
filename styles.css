@@ -1,130 +1,128 @@
-/* Jujutsu Kaisen Theme - Cursed Energy Aesthetic */
-@import url('https://fonts.googleapis.com/css2?family=Permanent+Marker&family=Roboto+Condensed:wght@400;700&display=swap');
+/* ==========================================================================
+   Neobrutalism Style - El Niño and La Niña
+   ========================================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700;900&display=swap');
 
 :root {
-  --bg-color: #0b0c10;
-  --card-bg: #12131a;
-  --text-color: #f1f5f9;
-  --accent-red: #ff2a5f;
-  --accent-purple: #9d4edd;
-  --accent-cyan: #00f0ff;
-  --border-dark: #2a2b36;
+    --bg-color: #f3f0e6;
+    --card-bg: #ffffff;
+    --border-color: #000000;
+    --accent-yellow: #ffe600;
+    --accent-pink: #ff6b8b;
+    --accent-cyan: #00e5ff;
+    --accent-orange: #ff8a65;
+    --border-width: 4px;
+    --shadow-offset: 5px;
+    --shadow-hover-offset: 8px;
 }
 
-/* Page Body Background */
+/* Base Layout & Typography */
 body#page-body.main-body {
-  background-color: var(--bg-color);
-  color: var(--text-color);
-  font-family: 'Roboto Condensed', sans-serif;
-  margin: 0;
-  padding: 50px 20px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  min-height: 100vh;
-  box-sizing: border-box;
+    background-color: var(--bg-color);
+    color: #000000;
+    font-family: 'Space Grotesk', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    margin: 0;
+    padding: 2.5rem 1.5rem;
+    line-height: 1.6;
+    max-width: 850px;
+    margin-left: auto;
+    margin-right: auto;
 }
 
-/* Main Heading - Domain Expansion Style */
-h1#main-heading.page-title {
-  font-family: 'Permanent Marker', cursive, sans-serif;
-  font-size: 3.2rem;
-  color: #ffffff;
-  text-transform: uppercase;
-  letter-spacing: 4px;
-  text-shadow: 
-    0 0 10px var(--accent-red),
-    0 0 20px var(--accent-red),
-    0 0 40px var(--accent-purple);
-  border-bottom: 4px solid var(--accent-red);
-  padding-bottom: 12px;
-  margin-bottom: 35px;
-  text-align: center;
+/* Main Heading */
+#main-heading.page-title {
+    font-size: 2.8rem;
+    font-weight: 900;
+    text-transform: uppercase;
+    background-color: var(--accent-yellow);
+    color: #000000;
+    display: inline-block;
+    padding: 12px 24px;
+    border: var(--border-width) solid var(--border-color);
+    box-shadow: var(--shadow-offset) var(--shadow-offset) 0px var(--border-color);
+    margin-bottom: 2rem;
+    letter-spacing: -0.5px;
 }
 
-/* Overview Card - Cursed Energy Frame */
-p#overview-paragraph.description-text {
-  background: var(--card-bg);
-  border: 2px solid var(--accent-purple);
-  border-radius: 8px;
-  padding: 24px 28px;
-  max-width: 800px;
-  font-size: 1.15rem;
-  line-height: 1.7;
-  box-shadow: 0 0 18px rgba(157, 78, 221, 0.4), inset 0 0 12px rgba(0, 0, 0, 0.8);
-  margin-bottom: 35px;
-  position: relative;
+/* Overview Paragraph */
+#overview-paragraph.description-text {
+    background-color: var(--card-bg);
+    border: var(--border-width) solid var(--border-color);
+    box-shadow: var(--shadow-offset) var(--shadow-offset) 0px var(--border-color);
+    padding: 24px;
+    font-size: 1.2rem;
+    font-weight: 500;
+    margin-bottom: 2.5rem;
 }
 
-p#overview-paragraph.description-text::before {
-  content: 'OVERVIEW //';
-  display: block;
-  font-weight: 700;
-  font-size: 0.85rem;
-  color: var(--accent-cyan);
-  letter-spacing: 2px;
-  margin-bottom: 8px;
+/* List Formatting */
+#enso-list.phenomena-list {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 2rem 0;
 }
 
-/* Unordered List Layout */
-ul#enso-list.phenomena-list {
-  list-style: none;
-  padding: 0;
-  margin: 0;
-  max-width: 800px;
-  width: 100%;
-  display: flex;
-  flex-direction: column;
-  gap: 20px;
+.list-item {
+    border: var(--border-width) solid var(--border-color);
+    box-shadow: var(--shadow-offset) var(--shadow-offset) 0px var(--border-color);
+    padding: 20px 24px;
+    margin-bottom: 1.5rem;
+    font-size: 1.1rem;
+    color: #000000;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
 }
 
-/* Base List Item Styling */
-li.list-item {
-  background-color: var(--card-bg);
-  padding: 20px 24px;
-  border-radius: 6px;
-  font-size: 1.05rem;
-  line-height: 1.6;
-  position: relative;
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
+.list-item:hover {
+    transform: translate(-3px, -3px);
+    box-shadow: var(--shadow-hover-offset) var(--shadow-hover-offset) 0px var(--border-color);
 }
 
-li.list-item:hover {
-  transform: translateY(-3px);
+/* Neobrutalist Color Accents for List Items */
+.warm-phase {
+    background-color: var(--accent-orange);
 }
 
-/* El Niño - Sukuna Crimson Aura */
-li#el-nino-item.warm-phase {
-  border-left: 6px solid var(--accent-red);
-  box-shadow: 0 0 15px rgba(255, 42, 95, 0.25);
+.cool-phase {
+    background-color: var(--accent-cyan);
 }
 
-li#el-nino-item.warm-phase strong {
-  color: var(--accent-red);
-  font-size: 1.2rem;
-  text-shadow: 0 0 8px rgba(255, 42, 95, 0.6);
+.cycle-info {
+    background-color: var(--accent-pink);
 }
 
-/* La Niña - Gojo Limitless Blue Aura */
-li#la-nina-item.cool-phase {
-  border-left: 6px solid var(--accent-cyan);
-  box-shadow: 0 0 15px rgba(0, 240, 255, 0.25);
+.list-item strong {
+    font-weight: 900;
+    text-transform: uppercase;
+    display: inline-block;
+    margin-right: 6px;
+    text-decoration: underline;
+    text-decoration-thickness: 3px;
 }
 
-li#la-nina-item.cool-phase strong {
-  color: var(--accent-cyan);
-  font-size: 1.2rem;
-  text-shadow: 0 0 8px rgba(0, 240, 255, 0.6);
+/* Neobrutalism Styling for the Shuffle Button */
+#shuffle-btn {
+    background-color: var(--accent-yellow) !important;
+    color: #000000 !important;
+    border: 4px solid #000000 !important;
+    box-shadow: 5px 5px 0px #000000 !important;
+    font-family: 'Space Grotesk', sans-serif !important;
+    font-weight: 900 !important;
+    font-size: 1.1rem !important;
+    text-transform: uppercase !important;
+    letter-spacing: 1px !important;
+    border-radius: 0px !important;
+    padding: 14px 28px !important;
+    cursor: pointer;
+    transition: transform 0.1s ease, box-shadow 0.1s ease !important;
 }
 
-/* Frequency & Cycles - Hollow Purple Energy */
-li#cycles-item.cycle-info {
-  border-left: 6px solid var(--accent-purple);
-  box-shadow: 0 0 15px rgba(157, 78, 221, 0.25);
+#shuffle-btn:hover {
+    transform: translate(-2px, -2px) !important;
+    box-shadow: 7px 7px 0px #000000 !important;
 }
 
-li#cycles-item.cycle-info strong {
-  color: var(--accent-purple);
-  font-size: 1.2rem;
-  text-shadow: 0 0 8px rgba(157, 78, 221, 0.6);
+#shuffle-btn:active {
+    transform: translate(3px, 3px) !important;
+    box-shadow: 2px 2px 0px #000000 !important;
 }
