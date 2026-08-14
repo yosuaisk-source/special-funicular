@@ -1,0 +1,130 @@
+/* Jujutsu Kaisen Theme - Cursed Energy Aesthetic */
+@import url('https://fonts.googleapis.com/css2?family=Permanent+Marker&family=Roboto+Condensed:wght@400;700&display=swap');
+
+:root {
+  --bg-color: #0b0c10;
+  --card-bg: #12131a;
+  --text-color: #f1f5f9;
+  --accent-red: #ff2a5f;
+  --accent-purple: #9d4edd;
+  --accent-cyan: #00f0ff;
+  --border-dark: #2a2b36;
+}
+
+/* Page Body Background */
+body#page-body.main-body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  font-family: 'Roboto Condensed', sans-serif;
+  margin: 0;
+  padding: 50px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+/* Main Heading - Domain Expansion Style */
+h1#main-heading.page-title {
+  font-family: 'Permanent Marker', cursive, sans-serif;
+  font-size: 3.2rem;
+  color: #ffffff;
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  text-shadow: 
+    0 0 10px var(--accent-red),
+    0 0 20px var(--accent-red),
+    0 0 40px var(--accent-purple);
+  border-bottom: 4px solid var(--accent-red);
+  padding-bottom: 12px;
+  margin-bottom: 35px;
+  text-align: center;
+}
+
+/* Overview Card - Cursed Energy Frame */
+p#overview-paragraph.description-text {
+  background: var(--card-bg);
+  border: 2px solid var(--accent-purple);
+  border-radius: 8px;
+  padding: 24px 28px;
+  max-width: 800px;
+  font-size: 1.15rem;
+  line-height: 1.7;
+  box-shadow: 0 0 18px rgba(157, 78, 221, 0.4), inset 0 0 12px rgba(0, 0, 0, 0.8);
+  margin-bottom: 35px;
+  position: relative;
+}
+
+p#overview-paragraph.description-text::before {
+  content: 'OVERVIEW //';
+  display: block;
+  font-weight: 700;
+  font-size: 0.85rem;
+  color: var(--accent-cyan);
+  letter-spacing: 2px;
+  margin-bottom: 8px;
+}
+
+/* Unordered List Layout */
+ul#enso-list.phenomena-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  max-width: 800px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Base List Item Styling */
+li.list-item {
+  background-color: var(--card-bg);
+  padding: 20px 24px;
+  border-radius: 6px;
+  font-size: 1.05rem;
+  line-height: 1.6;
+  position: relative;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+li.list-item:hover {
+  transform: translateY(-3px);
+}
+
+/* El Niño - Sukuna Crimson Aura */
+li#el-nino-item.warm-phase {
+  border-left: 6px solid var(--accent-red);
+  box-shadow: 0 0 15px rgba(255, 42, 95, 0.25);
+}
+
+li#el-nino-item.warm-phase strong {
+  color: var(--accent-red);
+  font-size: 1.2rem;
+  text-shadow: 0 0 8px rgba(255, 42, 95, 0.6);
+}
+
+/* La Niña - Gojo Limitless Blue Aura */
+li#la-nina-item.cool-phase {
+  border-left: 6px solid var(--accent-cyan);
+  box-shadow: 0 0 15px rgba(0, 240, 255, 0.25);
+}
+
+li#la-nina-item.cool-phase strong {
+  color: var(--accent-cyan);
+  font-size: 1.2rem;
+  text-shadow: 0 0 8px rgba(0, 240, 255, 0.6);
+}
+
+/* Frequency & Cycles - Hollow Purple Energy */
+li#cycles-item.cycle-info {
+  border-left: 6px solid var(--accent-purple);
+  box-shadow: 0 0 15px rgba(157, 78, 221, 0.25);
+}
+
+li#cycles-item.cycle-info strong {
+  color: var(--accent-purple);
+  font-size: 1.2rem;
+  text-shadow: 0 0 8px rgba(157, 78, 221, 0.6);
+}

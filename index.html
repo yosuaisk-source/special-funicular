@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>El Niño and La Niña</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body id="page-body" class="main-body">
+    <h1 id="main-heading" class="page-title">El Niño and La Niña</h1>
+    <p id="overview-paragraph" class="description-text">El Niño and La Niña are opposite phases of a naturally occurring global climate cycle known as the El Niño-Southern Oscillation (ENSO). These phenomena involve periodic fluctuations in ocean surface temperatures across the central and eastern equatorial Pacific, significantly altering atmospheric circulation and weather patterns worldwide.</p>
+    <ul id="enso-list" class="phenomena-list">
+        <li id="el-nino-item" class="list-item warm-phase"><strong>El Niño (Warm Phase):</strong> Characterized by warmer-than-average sea surface temperatures and weakened trade winds, often bringing increased rainfall and flooding to parts of the Americas while causing warmer global temperatures.</li>
+        <li id="la-nina-item" class="list-item cool-phase"><strong>La Niña (Cool Phase):</strong> Characterized by cooler-than-average ocean temperatures and stronger trade winds, typically bringing drier conditions to parts of North and South America and wetter weather to the western Pacific.</li>
+        <li id="cycles-item" class="list-item cycle-info"><strong>Frequency and Cycles:</strong> These climate events generally recur every two to seven years and last anywhere from nine months to several years.</li>
+    </ul>
+    <!-- Shuffle Button with Inline Styling -->
+    <button 
+        id="shuffle-btn" 
+        style="margin-top: 25px; padding: 12px 24px; font-family: 'Roboto Condensed', sans-serif; font-weight: bold; font-size: 1rem; color: #ffffff; background-color: #12131a; border: 2px solid #ff2a5f; border-radius: 6px; cursor: pointer; text-transform: uppercase; letter-spacing: 2px; box-shadow: 0 0 12px rgba(255, 42, 95, 0.4); transition: transform 0.2s, box-shadow 0.2s;" 
+        onclick="shuffleList()">
+        Shuffle Phenomena
+    </button>
+
+    <!-- JavaScript logic to shuffle the unordered list items -->
+    <script>
+        function shuffleList() {
+            const ul = document.getElementById('enso-list');
+            const items = Array.from(ul.children);
+            
+            // Fisher-Yates shuffle algorithm
+            for (let i = items.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                const temp = items[i];
+                items[i] = items[j];
+                items[j] = temp;
+            }
+            
+            // Re-append items in the new random order
+            items.forEach(item => ul.appendChild(item));
+        }
+    </script>
+
+</body>
+</html>
